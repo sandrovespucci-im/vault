@@ -7,7 +7,7 @@ It keeps the people, organisations, commitments, appointments, documents and fac
 This repository holds the design and the evidence. The code is not published here.
 
 - Site: https://vault-radar.it (invite only)
-- Author: Sandro Vespucci, Ai'm, Lecce, Italy
+- Author: Sandro Vespucci, Azeon, Lecce, Italy
 
 ## Why this repository exists
 
