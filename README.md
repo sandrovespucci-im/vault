@@ -4,7 +4,7 @@
 
 Vault keeps people, organisations, commitments, appointments, documents, and facts in a shared workspace. Connect Claude, ChatGPT, or a local model through an MCP-compatible client so the assistant can read or update that workspace. Switching assistants doesn't mean starting from an empty chat.
 
-**Hosted in the EU.** [Request an invite](https://vault-radar.it/#accesso).
+**Hosted in the EU.** [Request an invite](https://vault-radar.it/richiedi).
 
 ## Architecture
 
@@ -23,21 +23,11 @@ Vault keeps people, organisations, commitments, appointments, documents, and fac
 
 *Fictional example.* After a meeting with Northstar Studio, you tell your assistant: “I promised to send a revised proposal by Friday.” That commitment can be stored against the client. Before your next call, another connected assistant can retrieve it and tell you what's still open. If the second assistant infers a new deadline from a note, Vault keeps it as a proposal until you confirm it.
 
-## Visual walkthrough
+## Product demo
 
-*Illustrative mockups with fictional data, not screenshots of a live workspace.*
+[![Vault Radar product showreel](https://vault-radar.it/sito/v1/vault-showreel-poster.jpg)](https://vault-radar.it/sito/v1/vault-showreel.mp4)
 
-**01. Remember what was promised**
-
-![Northstar Studio’s record with an open proposal commitment and meeting-note source](docs/demo/01-record.svg)
-
-**02. Pick up in another assistant**
-
-![A connected assistant retrieves the outstanding proposal before the next call](docs/demo/02-retrieve.svg)
-
-**03. Keep the final say**
-
-![A suggested deadline change remains pending until explicitly confirmed](docs/demo/03-review.svg)
+[Watch the official Vault Radar showreel](https://vault-radar.it/sito/v1/vault-showreel.mp4). No sign-in required.
 
 ## Further reading
 
