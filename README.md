@@ -1,44 +1,31 @@
-# Vault
+# Vault Radar
 
-Vault is a work memory for AI assistants that the person, not the assistant, owns.
+**Vault Radar is a persistent work memory for AI assistants, controlled by the person whose work it records.** It is built for independent professionals and small teams who manage ongoing client relationships and don't want promises, decisions, or follow-ups to disappear into separate chat histories.
 
-It keeps the people, organisations, commitments, appointments, documents and facts of someone's working life in one place, and lets the assistants that person already uses (Claude, ChatGPT, a local model) read and add to it over the Model Context Protocol. The person sees what is held, where each item came from, and decides what a machine's guess becomes.
+Vault keeps people, organisations, commitments, appointments, documents, and facts in a shared workspace. Compatible assistants can read or update that workspace through the Model Context Protocol (MCP). Switching assistants doesn't mean starting from an empty chat.
 
-This repository holds the design and the evidence. The code is not published here.
+## Architecture
 
-- Site: https://vault-radar.it (invite only)
-- Author: Sandro Vespucci, Azeon, Lecce, Italy
+| Layer | Technology |
+| --- | --- |
+| Web application | Next.js, React, and TypeScript |
+| Persistent storage | PostgreSQL, with Supabase and Drizzle ORM |
+| Assistant integration | MCP server with OAuth |
 
-## Why this repository exists
+- **Controlled access.** Workspaces are isolated at the database level. Each assistant gets its own revocable grant: read-only or read-and-write.
+- **Facts and inferences stay separate.** A model's inference is held as a proposal until the person confirms or declines it.
+- **Provenance and revision history.** Changes record their source and, when applicable, which connected assistant made them. Corrections retain the previous version, and an assistant cannot permanently delete records.
+- **User control.** The web app lets the person review and correct what's stored, resolve proposals, and revoke an assistant's access.
 
-Work on person-governed AI memory has moved from reports to specifications, in particular the [Human Context Protocol](https://github.com/loyalagents/hcp-spec) (HCP) from the Loyal Agents initiative. Vault was built independently, for daily work, and turns out to have made many of the same choices. It also made some different ones. Both are worth writing down by someone who runs such a system rather than designs one on paper.
+## Example workflow
 
-## What is here
+*Fictional example.* After a meeting with Northstar Studio, you tell your assistant: “I promised to send a revised proposal by Friday.” That commitment can be stored against the client. Before your next call, another connected assistant can retrieve it and tell you what's still open. If the second assistant infers a new deadline from a note, Vault keeps it as a proposal until you confirm it.
 
-| Document | Content |
-|---|---|
-| [Comparison with HCP 2.0 draft 3](docs/hcp-draft-3-comparison.md) | Section by section: where Vault already behaves as the draft requires, where it does not, and what the draft does not yet cover |
+## Further reading
 
-A fuller description of the mechanisms and of the MCP interface is available on request to people working on these specifications.
+Vault was built independently and is not an implementation of the Human Context Protocol. The [comparison with HCP 2.0 draft 3](docs/hcp-draft-3-comparison.md) documents how the two approaches overlap and where they differ.
 
-Usage figures (how often the system's proposals are accepted or declined, how long decisions stay open, how often people correct what is stored) will be added as a monthly report.
+This repository contains documentation, not the application source code or customer data. The product is currently invite-only.
 
-## What Vault is, in brief
-
-- **One workspace per person or small team**, isolated from the others at the database level.
-- **A person-facing app** where everything held can be read, corrected and removed.
-- **An MCP server** with OAuth. Each assistant is approved separately, as read-only or read-and-write, and can be revoked at any time.
-- **Stated and inferred kept apart.** What the person says is stored as theirs. What a model derives is held as a proposal until the person confirms or declines it.
-- **Provenance on every write.** Each item and each change records where it came from and which connected assistant, if any, wrote it.
-- **Additive, reversible writes.** An assistant cannot permanently delete anything. Removal is a soft delete the person can undo; corrections keep the previous version.
-- **Hosted in the EU.**
-
-## What it is not
-
-- Not an implementation of HCP. It predates the draft and does not conform to it; the comparison says exactly where.
-- Not a general agent-memory library for developers. It is a product for the person whose memory it is.
-- Not a study. The evidence comes from real, continuous use since mid-2026, by a small number of people, and mostly from one long-running workspace. It is a long case, not a sample.
-
-## Contact
-
-Open an issue here, or write through https://vault-radar.it.
+**Sandro Vespucci · Azeon · Lecce, Italy**  
+[Vault Radar](https://vault-radar.it)
