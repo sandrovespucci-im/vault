@@ -2,7 +2,9 @@
 
 **Vault Radar is a persistent work memory for AI assistants, controlled by the person whose work it records.** It is built for independent professionals and small teams who manage ongoing client relationships and don't want promises, decisions, or follow-ups to disappear into separate chat histories.
 
-Vault keeps people, organisations, commitments, appointments, documents, and facts in a shared workspace. Compatible assistants can read or update that workspace through the Model Context Protocol (MCP). Switching assistants doesn't mean starting from an empty chat.
+Vault keeps people, organisations, commitments, appointments, documents, and facts in a shared workspace. Connect Claude, ChatGPT, or a local model through an MCP-compatible client so the assistant can read or update that workspace. Switching assistants doesn't mean starting from an empty chat.
+
+**Hosted in the EU.** [Request an invite](https://vault-radar.it/#accesso).
 
 ## Architecture
 
@@ -21,11 +23,27 @@ Vault keeps people, organisations, commitments, appointments, documents, and fac
 
 *Fictional example.* After a meeting with Northstar Studio, you tell your assistant: “I promised to send a revised proposal by Friday.” That commitment can be stored against the client. Before your next call, another connected assistant can retrieve it and tell you what's still open. If the second assistant infers a new deadline from a note, Vault keeps it as a proposal until you confirm it.
 
+## Visual walkthrough
+
+*Illustrative mockups with fictional data, not screenshots of a live workspace.*
+
+**01. Remember what was promised**
+
+![Northstar Studio’s record with an open proposal commitment and meeting-note source](docs/demo/01-record.svg)
+
+**02. Pick up in another assistant**
+
+![A connected assistant retrieves the outstanding proposal before the next call](docs/demo/02-retrieve.svg)
+
+**03. Keep the final say**
+
+![A suggested deadline change remains pending until explicitly confirmed](docs/demo/03-review.svg)
+
 ## Further reading
 
 Vault was built independently and is not an implementation of the Human Context Protocol. The [comparison with HCP 2.0 draft 3](docs/hcp-draft-3-comparison.md) documents how the two approaches overlap and where they differ.
 
-This repository contains documentation, not the application source code or customer data. The product is currently invite-only.
+This repository contains documentation, not the application source code or customer data.
 
 **Sandro Vespucci · Azeon · Lecce, Italy**  
 [Vault Radar](https://vault-radar.it)
