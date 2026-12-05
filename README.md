@@ -27,7 +27,13 @@ Vault keeps people, organisations, commitments, appointments, documents, and fac
 
 [![Vault Radar product showreel](https://vault-radar.it/sito/v1/vault-showreel-poster.jpg)](https://vault-radar.it/sito/v1/vault-showreel.mp4)
 
-[Watch the official Vault Radar showreel](https://vault-radar.it/sito/v1/vault-showreel.mp4). No sign-in required.
+[Watch the official Vault Radar showreel](https://vault-radar.it/sito/v1/vault-showreel.mp4). No sign-in required. The people and companies shown are part of the demo dataset.
+
+Prefer a quick walkthrough? These three illustrations use fictional data:
+
+1. [Record a commitment](docs/demo/01-record.svg)
+2. [Retrieve it from another assistant](docs/demo/02-retrieve.svg)
+3. [Review a proposed change](docs/demo/03-review.svg)
 
 ## Further reading
 
