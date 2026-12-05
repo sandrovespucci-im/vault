@@ -4,7 +4,7 @@
 
 Vault keeps people, organisations, commitments, appointments, documents, and facts in a shared workspace. Connect Claude, ChatGPT, or a local model through an MCP-compatible client so the assistant can read or update that workspace. Switching assistants doesn't mean starting from an empty chat.
 
-**Hosted in the EU.** [Request an invite](https://vault-radar.it/richiedi).
+**In daily use since mid-2026. Hosted in the EU.** [Request an invite](https://vault-radar.it/richiedi).
 
 ## Architecture
 

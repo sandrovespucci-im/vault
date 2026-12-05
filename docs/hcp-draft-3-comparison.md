@@ -1,8 +1,8 @@
-# Vault compared with HCP 2.0 draft 3
+# Vault Radar compared with HCP 2.0 draft 3
 
 Compared against the working revision of the [Human Context Protocol](https://github.com/loyalagents/hcp-spec) at commit `324c4ee` (30 November 2026). Section numbers are the draft's.
 
-Vault was not built to this specification and does not conform to it. The comparison is of behaviour: what a person and a connected assistant can and cannot do.
+Vault Radar (Vault for short) was built independently of this specification. The comparison is of behaviour: what a person and a connected assistant can and cannot do.
 
 Sections read in full: Introduction, Path to v2 Final, 3.5 to 3.8, 3.11, 3.12, 4.4, 4.5, 4.7, 5.1, 6.1.3 to 6.1.5.1, 7.1 to 7.3, 8.1, 8.3, 8.6, 10, 12, 15, 18, G1. Not yet compared: the HTTP Binding (9), VC Evidence (14), the Health and Education profiles (16), Delegated Authorization (17), Security and Privacy Considerations (21).
 
